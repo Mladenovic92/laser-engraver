@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Default language: Serbian (Cyrillic). English is in values-en/. -->
+<resources>
+    <string name="app_name">Ласерски гравер</string>
+
+    <!-- top bar / connection -->
+    <string name="conn_connecting">Повезивање…</string>
+    <string name="conn_none">Није повезано</string>
+    <string name="conn_connected">Повезано</string>
+    <string name="status_line">%1$s · X %2$s  Y %3$s</string>
+    <string name="btn_connect">Повежи</string>
+    <string name="btn_disconnect">Прекини везу</string>
+    <string name="btn_stop">СТОП</string>
+    <string name="tab_engrave">Гравирање</string>
+    <string name="tab_control">Управљање</string>
+    <string name="hint_not_connected">Повежите телефон на WiFi мрежу ласера (Laser_…, лозинка 12345678) у подешавањима, па додирните „Повежи“. Ако Android пита, изаберите да останете на тој мрежи иако нема интернет.</string>
+
+    <!-- job banner -->
+    <string name="job_paused">Паузирано</string>
+    <string name="job_engraving">Гравирање…</string>
+    <string name="btn_resume">Настави</string>
+    <string name="btn_pause">Пауза</string>
+    <string name="btn_ok">У реду</string>
+
+    <!-- engrave tab -->
+    <string name="no_picture">Још нема слике</string>
+    <string name="preview_desc">Преглед гравуре</string>
+    <string name="choose_photo">Изабери слику</string>
+    <string name="change_photo">Промени слику</string>
+    <string name="size_info">%1$d × %2$d мм · око %3$d мин</string>
+    <string name="sec_type">Врста гравирања</string>
+    <string name="sec_picture">Слика</string>
+    <string name="sec_laser">Ласер</string>
+    <string name="mode_line_art">Цртеж</string>
+    <string name="mode_dots">Тачке</string>
+    <string name="mode_shades">Нијансе</string>
+    <string name="mode_sketch">Скица</string>
+    <string name="hint_line_art">Црно-бело. За цртеже, логотипе и текст.</string>
+    <string name="hint_dots">Слика од ситних тачкица. Најбоље за фотографије.</string>
+    <string name="hint_shades">Снага ласера прати светлину слике. Мекан изглед фотографије.</string>
+    <string name="hint_sketch">Само ивице и обриси, као скица оловком.</string>
+    <string name="size_width">Величина (ширина)</string>
+    <string name="brightness">Осветљеност</string>
+    <string name="contrast">Контраст</string>
+    <string name="line_weight">Дебљина линија</string>
+    <string name="detail">Детаљи</string>
+    <string name="invert">Обрни (негатив)</string>
+    <string name="resolution">Резолуција (размак линија)</string>
+    <string name="res_fine">Фино</string>
+    <string name="res_normal">Нормално</string>
+    <string name="res_fast">Брзо</string>
+    <string name="res_draft">Грубо</string>
+    <string name="res_chip">%1$s %2$s мм</string>
+    <string name="mm_value">%1$d мм</string>
+    <string name="preset_very_light">Врло светло</string>
+    <string name="preset_light">Светло</string>
+    <string name="preset_medium">Средње</string>
+    <string name="preset_dark">Тамно</string>
+    <string name="power">Снага</string>
+    <string name="power_value">%1$d %%</string>
+    <string name="min_power">Снага за најсветлији тон</string>
+    <string name="speed">Брзина</string>
+    <string name="speed_value">%1$d мм/мин</string>
+    <string name="passes">Број пролаза</string>
+    <string name="frame_dot" formatted="false">Слаба тачка током оквира (1 %)</string>
+    <string name="origin_hint">Без мапе подлоге, тренутни положај главе је доњи леви угао слике (гледано са вашег места). Прво погледајте „Преглед“ или исцртајте „Оквир“.</string>
+    <string name="btn_frame">Оквир</string>
+    <string name="btn_engrave">Гравирај</string>
+    <string name="confirm_title">Покренути гравирање?</string>
+    <string name="confirm_text">Ласер ће радити са %1$d %% снаге.\n\n• Ставите заштитне наочаре за ласер\n• Дрво је испод главе и фокусирано\n• Не остављајте ласер без надзора\n\nГравирање се извршава са SD картице ласера, па се наставља и ако телефон изгуби везу. „СТОП“ прекида рад.</string>
+    <string name="btn_start">Покрени</string>
+    <string name="btn_cancel">Откажи</string>
+
+    <!-- control tab -->
+    <string name="ctl_state">Стање: %1$s</string>
+    <string name="ctl_position">Положај: X %1$s   Y %2$s</string>
+    <string name="ctl_on_limit">Глава је на крајњем прекидачу: одмакните је од ивице</string>
+    <string name="sec_move">Померање главе (ласер угашен)</string>
+    <string name="jog_hint">▲ = од вас, ▼ = ка вама, ◀ ▶ = лево и десно, гледано са вашег места.</string>
+    <string name="btn_home">Почетна позиција</string>
+    <string name="btn_unlock">Откључај</string>
+    <string name="sec_messages">Поруке са ласера</string>
+
+    <!-- machine states (GRBL) -->
+    <string name="state_idle">Мирује</string>
+    <string name="state_run">Ради</string>
+    <string name="state_hold">Пауза</string>
+    <string name="state_jog">Помера се</string>
+    <string name="state_home">Тражи почетну позицију</string>
+    <string name="state_alarm">Аларм</string>
+    <string name="state_door">Врата отворена</string>
+    <string name="state_sleep">Спава</string>
+    <string name="state_check">Провера</string>
+
+    <!-- laser replies -->
+    <string name="err_busy_reply">ласер је заузет (није у мировању)</string>
+    <string name="err_locked">ласер је закључан због аларма: додирните „Откључај“ или „Почетна позиција“</string>
+    <string name="err_out_of_area">померање излази ван радне површине</string>
+    <string name="alarm_1">граничник: глава је ударила у крајњи прекидач. Откључајте, па је одмакните од ивице</string>
+    <string name="alarm_2">померање ван радне површине</string>
+    <string name="alarm_3">ресет током кретања: позиција је изгубљена, вратите машину на почетну позицију</string>
+    <string name="alarm_homing">тражење почетне позиције није успело: проверите крајње прекидаче</string>
+
+    <!-- connection errors -->
+    <string name="err_unreachable">Ласер на адреси %1$s није доступан. Да ли је телефон повезан на WiFi мрежу ласера (Laser_…)?</string>
+    <string name="err_no_answer">Ласер не одговара на команду %1$s</string>
+    <string name="err_not_finished">Ласер није завршио на време</string>
+    <string name="err_lost">Веза са ласером је изгубљена</string>
+    <string name="err_alarm_unlock">Аларм на ласеру. Откључајте га на картици „Управљање“.</string>
+    <string name="err_not_connected">Нисте повезани са ласером</string>
+    <string name="err_upload">Слање на ласер није успело (HTTP %1$d)</string>
+    <string name="wifi_lost">WiFi веза са ласером је прекинута</string>
+    <string name="err_no_wifi">Телефон није на WiFi мрежи. Прво га повежите на мрежу ласера (Laser_…, лозинка 12345678).</string>
+    <string name="conn_closed">Веза са ласером је затворена</string>
+    <string name="msg_app">[Апликација] %1$s</string>
+
+    <!-- jobs -->
+    <string name="err_open_picture">Слика не може да се отвори: %1$s</string>
+    <string name="err_connect_failed">Повезивање није успело</string>
+    <string name="job_stopped">Заустављено. Ласер је угашен.</string>
+    <string name="err_command_failed">Команда није успела</string>
+    <string name="err_choose_picture">Прво изаберите слику</string>
+    <string name="job_tracing">Исцртавање оквира…</string>
+    <string name="job_traced">Оквир је исцртан. Да ли је цео на дрвету?</string>
+    <string name="job_preparing">Припрема гравирања…</string>
+    <string name="job_sending">Слање на ласер…</string>
+    <string name="job_lost_connection">Телефон је изгубио везу. Ласер наставља гравирање са своје SD картице; поново се повежите да бисте пратили или зауставили рад.</string>
+    <string name="err_alarm_during">Аларм на ласеру током рада: %1$s</string>
+    <string name="err_not_started">Ласер није покренуо гравирање</string>
+    <string name="job_done">Готово! Глава је враћена на почетну тачку.</string>
+    <string name="err_no_status">Ласер још није послао стање</string>
+    <string name="err_in_alarm">Ласер је у аларму. Додирните „Откључај“ (или „Почетна позиција“) на картици „Управљање“.</string>
+    <string name="err_busy">Ласер је заузет (%1$s). Сачекајте или притисните „СТОП“.</string>
+    <string name="err_on_limit">Глава је на крајњем прекидачу. Прво је одмакните од ивице рама.</string>
+    <string name="job_frame_name">Оквир</string>
+    <string name="job_engrave_name">Гравирање</string>
+    <string name="job_error">%1$s: %2$s</string>
+
+    <!-- workpiece tab -->
+    <string name="tab_workpiece">Подлога</string>
+    <string name="ws_hint">Стрелицама доведите главу на ивицу или угао дрвета, па додирните „Додај тачку“. Поновите за сваку ивицу. Главу не померајте руком, само стрелицама: иначе мапа више није тачна.</string>
+    <string name="aim_dot">Нишанска тачка</string>
+    <string name="aim_hint">Слаба ласерска тачка показује где је глава. Сама се гаси после 1 минута без померања. Носите заштитне наочаре.</string>
+    <string name="aim_value">%1$s %%</string>
+    <string name="btn_add_point">Додај тачку</string>
+    <string name="btn_undo_point">Обриши последњу</string>
+    <string name="btn_clear_points">Очисти</string>
+    <string name="ws_points_title">Тачке ивице</string>
+    <string name="ws_point">%1$d.  X %2$s   Y %3$s</string>
+    <string name="ws_no_points">Још нема тачака. Потребне су бар 2 (супротни углови), боље 4 (сви углови).</string>
+    <string name="ws_size">Подлога: %1$d × %2$d мм</string>
+    <string name="ws_placement">Положај слике</string>
+    <string name="btn_center">Центрирај</string>
+    <string name="btn_fit">Уклопи</string>
+    <string name="ws_use">Гравирај на изабраним местима</string>
+    <string name="ws_tap_hint">Додирните подлогу да померите слику.</string>
+    <string name="ws_outside">Слика излази ван подлоге! Смањите је или померите.</string>
+    <string name="ws_stale">Ласер је ресетован или поново повезан, па положај можда више није тачан. Исцртајте оквир да проверите, или мапирајте поново.</string>
+    <string name="ws_empty_canvas">Додајте тачке да бисте видели подлогу</string>
+    <string name="ws_legend">● тачке ивице   ✚ глава ласера   ▭ слика</string>
+    <string name="start_mapped">Почетна тачка: мапирана подлога. Слику постављате на картици „Подлога“.</string>
+    <string name="err_no_position">Ласер још није послао положај</string>
+
+    <!-- preview, editor, orientation, descriptions -->
+    <string name="desc_size">Ширина гравуре на дрвету. Висина се рачуна сама, према облику слике.</string>
+    <string name="desc_brightness">Удесно = светлија слика (мање горења), улево = тамнија.</string>
+    <string name="desc_contrast">Удесно = јача разлика између светлих и тамних делова.</string>
+    <string name="desc_line_weight">Веће = више делова слике постаје линија, па су линије дебље.</string>
+    <string name="desc_detail">Веће = гравира се више ситних ивица.</string>
+    <string name="desc_invert">Замењује светло и тамно: гори оно што је на слици светло.</string>
+    <string name="desc_resolution">Размак између линија које ласер гравира. Мањи размак = финије, али спорије.</string>
+    <string name="desc_presets">Готове комбинације снаге и брзине за дрво. Изаберите једну, па по жељи дотерајте испод.</string>
+    <string name="desc_power">Јачина ласера. Више = тамније и дубље. Прво пробајте на отпатку дрвета.</string>
+    <string name="desc_min_power">Снага за најсветлије нијансе. Повећајте ако се светли делови не виде.</string>
+    <string name="desc_speed">Брзина главе док гори. Спорије = тамније, брже = светлије.</string>
+    <string name="desc_passes">Колико пута се слика гравира на истом месту. Више пролаза = тамније.</string>
+    <string name="desc_frame_dot">Док глава обилази оквир, ласер светли слабом тачком, па видите ивице. Не гори дрво.</string>
+    <string name="desc_actions">„Преглед“ показује где ће слика бити на подлози. „Оквир“ обилази ивицу слике са угашеним ласером. „Гравирај“ прво приказује преглед, па тек онда покреће ласер.</string>
+    <string name="desc_step">Колико се глава помери на један додир стрелице.</string>
+    <string name="desc_home_unlock">„Почетна позиција“: глава иде у свој угао и машина поново зна тачан положај (после тога проверите мапу подлоге). „Откључај“: скида блокаду после аларма, кад отклоните узрок.</string>
+    <string name="aim_power">Јачина тачке</string>
+    <string name="desc_aim_power">Довољно је око 1. Јача тачка може да остави траг на дрвету.</string>
+    <string name="desc_add_point">Памти тренутни положај главе као тачку на ивици дрвета.</string>
+    <string name="desc_points_buttons">„Обриши последњу“ брише последњу тачку, „Очисти“ брише целу мапу.</string>
+    <string name="desc_center_fit">„Центрирај“ ставља слику у средину подлоге. „Уклопи“ мења величину слике да стане на подлогу, са 3 мм ивице.</string>
+    <string name="desc_use_map">Укључено: гравура иде тамо где сте превукли слику (и њене копије). Искључено: једна слика почиње од тренутног положаја главе.</string>
+    <string name="desc_edit">„Уреди слику“: исецање, окретање и огледало пре гравирања.</string>
+    <string name="desc_pause">„Пауза“ зауставља главу и гаси ласер, „Настави“ наставља тамо где је стало. „Откажи“ прекида посао до краја.</string>
+    <string name="job_cancelled">Гравирање је отказано. Ласер је угашен.</string>
+    <string name="btn_cancel_job">Откажи</string>
+    <string name="cancel_job_title">Отказати гравирање?</string>
+    <string name="cancel_job_text">Ласер се одмах гаси и глава стаје. Овај посао не може да се настави, мора да се покрене испочетка.</string>
+    <string name="btn_cancel_job_confirm">Откажи гравирање</string>
+    <string name="btn_back">Назад</string>
+    <string name="btn_edit">Уреди слику</string>
+    <string name="edit_title">Уређивање слике</string>
+    <string name="edit_hint">Превуците угао оквира да исечете слику, или превуците унутар оквира да га померите.</string>
+    <string name="edit_rotate_left">⟲ 90°</string>
+    <string name="edit_rotate_right">⟳ 90°</string>
+    <string name="edit_flip_h">⇆ Огледало</string>
+    <string name="edit_flip_v">⇅ Наопако</string>
+    <string name="desc_rotate">⟲ ⟳ окрећу слику за 90°. „Огледало“ замењује леву и десну страну, „Наопако“ горе и доле.</string>
+    <string name="edit_straighten">Исправи нагиб</string>
+    <string name="edit_degrees">%1$d°</string>
+    <string name="desc_straighten">Окреће слику за мали угао, нпр. ако је фотографија искривљена.</string>
+    <string name="edit_reset_crop">Цела слика</string>
+    <string name="edit_reset_all">Поништи све</string>
+    <string name="btn_apply">Примени</string>
+    <string name="btn_preview">Преглед</string>
+    <string name="preview_title">Преглед гравирања</string>
+    <string name="preview_info">%1$d × %2$d мм · око %3$d мин · %4$d %% снаге · %5$d мм/мин</string>
+    <string name="preview_start_mapped">Слика иде на место које сте изабрали на мапираној подлози.</string>
+    <string name="preview_start_head">Слика почиње од тренутног положаја главе (✚): то је њен доњи леви угао, гледано са вашег места.</string>
+    <string name="preview_no_head">Повежите се са ласером да видите где ће бити слика.</string>
+    <string name="preview_no_map">Подлога није мапирана, па апликација не може да провери да ли слика стаје на дрво. Користите „Оквир“ или мапирајте подлогу на картици „Подлога“.</string>
+    <string name="outside_title">⚠ Слика излази ван подлоге!</string>
+    <string name="outside_text">Део слике ће бити гравиран ван дрвета. Смањите слику или је померите на картици „Подлога“. Ако ипак желите да гравирате, додирните „Ипак гравирај“.</string>
+    <string name="btn_engrave_anyway">Ипак гравирај</string>
+    <string name="btn_close">Затвори</string>
+    <string name="map_grid">мрежа %1$d мм</string>
+    <string name="map_you">▼ ви стојите овде</string>
+    <string name="sec_orientation">Положај гравера</string>
+    <string name="orientation_hint">Ако стрелице не померају главу на праву страну (нпр. гравер је окренут), подесите овде куда иду осе машине гледано са места где стојите. Ово важи за стрелице, мапу и правац слике.</string>
+    <string name="orient_test_hint">„Тест“ помери главу 15 мм по тој оси и врати је назад. Гледајте куда прво крене и изаберите тај смер.</string>
+    <string name="orient_x">X оса машине иде:</string>
+    <string name="orient_y">Y оса машине иде:</string>
+    <string name="orient_y_hint">Y се подеси сам када изаберете X. Проверите га тестом и промените ако не одговара.</string>
+    <string name="btn_test_axis">Тест</string>
+    <string name="dir_right">→ десно</string>
+    <string name="dir_left">← лево</string>
+    <string name="dir_up">↑ од вас</string>
+    <string name="dir_down">↓ ка вама</string>
+    <string name="btn_orient_reset">Врати подразумевано</string>
+    <string name="credits_made_by">Направио</string>
+    <string name="err_sd_busy">Ласер има отворен посао са SD картице (ради или је паузиран), па не прима друге команде. Наставите га или га откажите, па онда померајте главу.</string>
+
+    <!-- copies, saved workpieces -->
+    <string name="ws_drag_hint">Превуците слику прстом да је померите. Додирните копију да је изаберете.</string>
+    <string name="ws_stale_home">Положај машине можда више није исти као при мапирању. Притисните „Почетна позиција“: ова подлога је снимљена после ње, па ће опет бити тачна.</string>
+    <string name="copies_count">Број копија слике: %1$d</string>
+    <string name="btn_add_copy">+ Копија</string>
+    <string name="btn_remove_copy">Обриши изабрану</string>
+    <string name="btn_arrange">Распореди</string>
+    <string name="desc_copies">„+ Копија“ додаје још једну исту слику (нпр. за више привезака одједном); превуците сваку на своје место. „Распореди“ их равномерно поређа по подлози. „Центрирај“ ставља изабрану у средину, „Уклопи“ мења величину једне слике да стане на подлогу. Све копије се гравирају у истом послу.</string>
+    <string name="ws_map_title">Мапирање дрвета</string>
+    <string name="ws_homed_yes">Машина је враћена на почетну позицију: положаји ће бити исти и следећи пут.</string>
+    <string name="ws_homed_no">Машина још није враћена на почетну позицију од повезивања.</string>
+    <string name="tpl_home_tip">Савет: пре мапирања притисните „Почетна позиција“. Тако сачувана подлога остаје тачна и после поновног укључивања ласера (довољно је опет притиснути „Почетна позиција“).</string>
+    <string name="tpl_title">Сачуване подлоге</string>
+    <string name="tpl_loaded">Учитано: %1$s</string>
+    <string name="tpl_none_loaded">Ниједна сачувана подлога није учитана.</string>
+    <string name="btn_tpl_save">Сачувај подлогу…</string>
+    <string name="desc_templates">Чува мапу дрвета, положај свих копија слике, величину слике и подешавања ласера (врста, снага, брзина, пролази). Фотографија се не чува, па сваки пут можете гравирати другу.</string>
+    <string name="tpl_empty">Још нема сачуваних подлога. Мапирајте дрво и поставите слику, па додирните „Сачувај подлогу…“.</string>
+    <string name="tpl_info">%1$d тачака · %2$d коп. · слика %3$d мм · %4$s</string>
+    <string name="btn_load">Учитај</string>
+    <string name="btn_delete">Обриши</string>
+    <string name="tpl_save_title">Сачувај подлогу</string>
+    <string name="tpl_name_label">Назив (нпр. Привесци за кључеве)</string>
+    <string name="tpl_overwrite">Подлога са овим називом већ постоји и биће замењена новом верзијом.</string>
+    <string name="btn_save">Сачувај</string>
+    <string name="tpl_delete_title">Обрисати подлогу „%1$s“?</string>
+    <string name="tpl_saved">Подлога „%1$s“ је сачувана.</string>
+</resources>

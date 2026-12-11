@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.nc
+*_preview.png
+.idea/
+*.iml
+.DS_Store

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Languages the user can pick for this app in Android settings (Apps > Laser Engraver > Language). -->
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="sr" />
+    <locale android:name="en" />
+</locale-config>

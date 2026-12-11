@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Laser Engraver</string>
+
+    <string name="conn_connecting">Connecting…</string>
+    <string name="conn_none">Not connected</string>
+    <string name="conn_connected">Connected</string>
+    <string name="status_line">%1$s · X %2$s  Y %3$s</string>
+    <string name="btn_connect">Connect</string>
+    <string name="btn_disconnect">Disconnect</string>
+    <string name="btn_stop">STOP</string>
+    <string name="tab_engrave">Engrave</string>
+    <string name="tab_control">Control</string>
+    <string name="hint_not_connected">Connect the phone to the laser\'s WiFi (Laser_…, password 12345678) in Android settings, then tap Connect. If Android asks, choose to stay on that WiFi even though it has no internet.</string>
+
+    <string name="job_paused">Paused</string>
+    <string name="job_engraving">Engraving…</string>
+    <string name="btn_resume">Resume</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_ok">OK</string>
+
+    <string name="no_picture">No picture yet</string>
+    <string name="preview_desc">Engraving preview</string>
+    <string name="choose_photo">Choose photo</string>
+    <string name="change_photo">Change photo</string>
+    <string name="size_info">%1$d × %2$d mm · about %3$d min</string>
+    <string name="sec_type">Type</string>
+    <string name="sec_picture">Picture</string>
+    <string name="sec_laser">Laser</string>
+    <string name="mode_line_art">Line art</string>
+    <string name="mode_dots">Dots</string>
+    <string name="mode_shades">Shades</string>
+    <string name="mode_sketch">Sketch</string>
+    <string name="hint_line_art">Black &amp; white. For drawings, logos and text.</string>
+    <string name="hint_dots">Dithered dots. Best for photos.</string>
+    <string name="hint_shades">Laser power follows brightness. Soft photo look.</string>
+    <string name="hint_sketch">Only edges and outlines, like a pencil sketch.</string>
+    <string name="size_width">Size (width)</string>
+    <string name="brightness">Brightness</string>
+    <string name="contrast">Contrast</string>
+    <string name="line_weight">Line weight</string>
+    <string name="detail">Detail</string>
+    <string name="invert">Invert (negative)</string>
+    <string name="resolution">Detail (line spacing)</string>
+    <string name="res_fine">Fine</string>
+    <string name="res_normal">Normal</string>
+    <string name="res_fast">Fast</string>
+    <string name="res_draft">Draft</string>
+    <string name="res_chip">%1$s %2$s mm</string>
+    <string name="mm_value">%1$d mm</string>
+    <string name="preset_very_light">Very light</string>
+    <string name="preset_light">Light</string>
+    <string name="preset_medium">Medium</string>
+    <string name="preset_dark">Dark</string>
+    <string name="power">Power</string>
+    <string name="power_value">%1$d %%</string>
+    <string name="min_power">Lightest tone power</string>
+    <string name="speed">Speed</string>
+    <string name="speed_value">%1$d mm/min</string>
+    <string name="passes">Passes</string>
+    <string name="frame_dot" formatted="false">Faint dot while framing (1 %)</string>
+    <string name="origin_hint">Without a workpiece map, the head\'s current position is the bottom-left corner of the picture (as seen from where you stand). Check the Preview or run Frame first.</string>
+    <string name="btn_frame">Frame</string>
+    <string name="btn_engrave">Engrave</string>
+    <string name="confirm_title">Start engraving?</string>
+    <string name="confirm_text">The laser will fire at %1$d %% power.\n\n• Wear the laser safety glasses\n• Wood is under the head and focused\n• Don\'t leave the laser unattended\n\nThe job runs from the laser\'s SD card, so it continues even if the phone disconnects. Use STOP to cancel.</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <string name="ctl_state">State: %1$s</string>
+    <string name="ctl_position">Position: X %1$s   Y %2$s</string>
+    <string name="ctl_on_limit">Head is on a limit switch: move it away from the edge</string>
+    <string name="sec_move">Move head (laser off)</string>
+    <string name="jog_hint">▲ = away from you, ▼ = toward you, ◀ ▶ = left and right, as seen from where you stand.</string>
+    <string name="btn_home">Home</string>
+    <string name="btn_unlock">Unlock</string>
+    <string name="sec_messages">Messages from the laser</string>
+
+    <string name="state_idle">Idle</string>
+    <string name="state_run">Running</string>
+    <string name="state_hold">Paused</string>
+    <string name="state_jog">Moving</string>
+    <string name="state_home">Homing</string>
+    <string name="state_alarm">Alarm</string>
+    <string name="state_door">Door open</string>
+    <string name="state_sleep">Sleeping</string>
+    <string name="state_check">Check mode</string>
+
+    <string name="err_busy_reply">the laser is busy (not idle)</string>
+    <string name="err_locked">the laser is locked by an alarm: tap Unlock or Home</string>
+    <string name="err_out_of_area">move goes outside the work area</string>
+    <string name="alarm_1">hard limit: the head hit a limit switch. Unlock, then move it away from the edge</string>
+    <string name="alarm_2">move outside the work area</string>
+    <string name="alarm_3">reset while moving: position lost, home the machine</string>
+    <string name="alarm_homing">homing failed: check the limit switches</string>
+
+    <string name="err_unreachable">Can\'t reach the laser at %1$s. Is the phone on the laser\'s WiFi (Laser_…)?</string>
+    <string name="err_no_answer">No answer from the laser to %1$s</string>
+    <string name="err_not_finished">The laser didn\'t finish in time</string>
+    <string name="err_lost">Lost the connection to the laser</string>
+    <string name="err_alarm_unlock">Laser alarm. Unlock it on the Control tab.</string>
+    <string name="err_not_connected">Not connected to the laser</string>
+    <string name="err_upload">Upload to the laser failed (HTTP %1$d)</string>
+    <string name="wifi_lost">WiFi to the laser was lost</string>
+    <string name="err_no_wifi">The phone isn\'t on WiFi. Connect it to the laser\'s network (Laser_…, password 12345678) first.</string>
+    <string name="conn_closed">Connection to the laser closed</string>
+    <string name="msg_app">[App] %1$s</string>
+
+    <string name="err_open_picture">Couldn\'t open that picture: %1$s</string>
+    <string name="err_connect_failed">Connection failed</string>
+    <string name="job_stopped">Stopped. The laser is off.</string>
+    <string name="err_command_failed">Command failed</string>
+    <string name="err_choose_picture">Choose a picture first</string>
+    <string name="job_tracing">Tracing the outline…</string>
+    <string name="job_traced">Outline traced. Is it on the wood?</string>
+    <string name="job_preparing">Preparing the job…</string>
+    <string name="job_sending">Sending to the laser…</string>
+    <string name="job_lost_connection">Phone lost the connection. The laser keeps engraving from its SD card; reconnect to watch or stop it.</string>
+    <string name="err_alarm_during">Laser alarm during the job: %1$s</string>
+    <string name="err_not_started">The laser didn\'t start the job</string>
+    <string name="job_done">Done! The head is back at its start point.</string>
+    <string name="err_no_status">No status from the laser yet</string>
+    <string name="err_in_alarm">The laser is in alarm. Tap Unlock (or Home) on the Control tab.</string>
+    <string name="err_busy">The laser is busy (%1$s). Wait, or press STOP.</string>
+    <string name="err_on_limit">The head is on a limit switch. Move it off the frame edge first.</string>
+    <string name="job_frame_name">Framing</string>
+    <string name="job_engrave_name">Engraving</string>
+    <string name="job_error">%1$s: %2$s</string>
+
+    <string name="tab_workpiece">Workpiece</string>
+    <string name="ws_hint">Use the arrows to bring the head to an edge or corner of the wood, then tap Add point. Repeat for each edge. Don\'t push the head by hand, only use the arrows, or the map won\'t be accurate.</string>
+    <string name="aim_dot">Aiming dot</string>
+    <string name="aim_hint">A faint laser dot shows where the head is. It switches itself off after 1 minute without moving. Wear the safety glasses.</string>
+    <string name="aim_value">%1$s %%</string>
+    <string name="btn_add_point">Add point</string>
+    <string name="btn_undo_point">Remove last</string>
+    <string name="btn_clear_points">Clear</string>
+    <string name="ws_points_title">Border points</string>
+    <string name="ws_point">%1$d.  X %2$s   Y %3$s</string>
+    <string name="ws_no_points">No points yet. You need at least 2 (opposite corners), 4 is better (all corners).</string>
+    <string name="ws_size">Workpiece: %1$d × %2$d mm</string>
+    <string name="ws_placement">Picture placement</string>
+    <string name="btn_center">Center</string>
+    <string name="btn_fit">Fit</string>
+    <string name="ws_use">Engrave at the chosen spots</string>
+    <string name="ws_tap_hint">Tap the workpiece to move the picture.</string>
+    <string name="ws_outside">The picture goes outside the workpiece! Make it smaller or move it.</string>
+    <string name="ws_stale">The laser was reset or reconnected, so the position may no longer match. Frame to check, or map again.</string>
+    <string name="ws_empty_canvas">Add points to see the workpiece</string>
+    <string name="ws_legend">● border points   ✚ laser head   ▭ picture</string>
+    <string name="start_mapped">Start point: the mapped workpiece. Place the picture on the Workpiece tab.</string>
+    <string name="err_no_position">No position from the laser yet</string>
+
+    <!-- preview, editor, orientation, descriptions -->
+    <string name="desc_size">Width of the engraving on the wood. The height follows from the picture\'s shape.</string>
+    <string name="desc_brightness">Right = lighter picture (less burning), left = darker.</string>
+    <string name="desc_contrast">Right = stronger difference between light and dark parts.</string>
+    <string name="desc_line_weight">Higher = more of the picture becomes lines, so the lines are thicker.</string>
+    <string name="desc_detail">Higher = more small edges get engraved.</string>
+    <string name="desc_invert">Swaps light and dark: what is light in the picture gets burned.</string>
+    <string name="desc_resolution">Distance between the lines the laser engraves. Smaller = finer but slower.</string>
+    <string name="desc_presets">Ready-made power and speed combinations for wood. Pick one, then fine-tune below if you like.</string>
+    <string name="desc_power">Laser strength. Higher = darker and deeper. Try it on a scrap piece first.</string>
+    <string name="desc_min_power">Power for the lightest shades. Raise it if light parts don\'t show.</string>
+    <string name="desc_speed">How fast the head moves while burning. Slower = darker, faster = lighter.</string>
+    <string name="desc_passes">How many times the picture is engraved in the same place. More passes = darker.</string>
+    <string name="desc_frame_dot">While the head traces the frame, the laser shows a faint dot so you can see the edges. It doesn\'t burn the wood.</string>
+    <string name="desc_actions">Preview shows where the picture goes on the workpiece. Frame traces the picture\'s edge with the laser off. Engrave shows the preview first and only then starts the laser.</string>
+    <string name="desc_step">How far the head moves per tap of an arrow.</string>
+    <string name="desc_home_unlock">Home: the head goes to its corner and the machine knows its exact position again (check the workpiece map afterwards). Unlock: clears the lock after an alarm, once you\'ve fixed the cause.</string>
+    <string name="aim_power">Dot strength</string>
+    <string name="desc_aim_power">About 1 is enough. A stronger dot can leave a mark on the wood.</string>
+    <string name="desc_add_point">Saves the head\'s current position as a point on the wood\'s border.</string>
+    <string name="desc_points_buttons">Remove last deletes the last point, Clear deletes the whole map.</string>
+    <string name="desc_center_fit">Center puts the picture in the middle of the workpiece. Fit resizes the picture to fit the workpiece, with a 3 mm margin.</string>
+    <string name="desc_use_map">On: the engraving goes where you dragged the picture (and its copies). Off: a single picture starts at the head\'s current position.</string>
+    <string name="desc_edit">Edit picture: crop, rotate and mirror before engraving.</string>
+    <string name="desc_pause">Pause stops the head and turns the laser off, Resume continues where it stopped. Cancel ends the job for good.</string>
+    <string name="job_cancelled">Engraving cancelled. The laser is off.</string>
+    <string name="btn_cancel_job">Cancel</string>
+    <string name="cancel_job_title">Cancel the engraving?</string>
+    <string name="cancel_job_text">The laser turns off and the head stops right away. This job can\'t be resumed; it has to be started again from the beginning.</string>
+    <string name="btn_cancel_job_confirm">Cancel engraving</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_edit">Edit picture</string>
+    <string name="edit_title">Edit picture</string>
+    <string name="edit_hint">Drag a corner of the frame to crop, or drag inside the frame to move it.</string>
+    <string name="edit_rotate_left">⟲ 90°</string>
+    <string name="edit_rotate_right">⟳ 90°</string>
+    <string name="edit_flip_h">⇆ Mirror</string>
+    <string name="edit_flip_v">⇅ Upside down</string>
+    <string name="desc_rotate">⟲ ⟳ rotate the picture by 90°. Mirror swaps left and right, Upside down swaps top and bottom.</string>
+    <string name="edit_straighten">Straighten</string>
+    <string name="edit_degrees">%1$d°</string>
+    <string name="desc_straighten">Rotates the picture by a small angle, e.g. if the photo is crooked.</string>
+    <string name="edit_reset_crop">Whole picture</string>
+    <string name="edit_reset_all">Undo all</string>
+    <string name="btn_apply">Apply</string>
+    <string name="btn_preview">Preview</string>
+    <string name="preview_title">Engraving preview</string>
+    <string name="preview_info">%1$d × %2$d mm · about %3$d min · %4$d %% power · %5$d mm/min</string>
+    <string name="preview_start_mapped">The picture goes where you placed it on the mapped workpiece.</string>
+    <string name="preview_start_head">The picture starts at the head\'s current position (✚): that is its bottom-left corner, as seen from where you stand.</string>
+    <string name="preview_no_head">Connect to the laser to see where the picture will go.</string>
+    <string name="preview_no_map">The workpiece isn\'t mapped, so the app can\'t check that the picture fits on the wood. Use Frame, or map the workpiece on the Workpiece tab.</string>
+    <string name="outside_title">⚠ The picture goes outside the workpiece!</string>
+    <string name="outside_text">Part of the picture will be engraved off the wood. Make it smaller or move it on the Workpiece tab. If you still want to engrave, tap Engrave anyway.</string>
+    <string name="btn_engrave_anyway">Engrave anyway</string>
+    <string name="btn_close">Close</string>
+    <string name="map_grid">grid %1$d mm</string>
+    <string name="map_you">▼ you stand here</string>
+    <string name="sec_orientation">Engraver position</string>
+    <string name="orientation_hint">If the arrows don\'t move the head the right way (e.g. the engraver is turned), set here which way the machine\'s axes go as seen from where you stand. This applies to the arrows, the map and the picture\'s direction.</string>
+    <string name="orient_test_hint">Test moves the head 15 mm along that axis and back. Watch which way it goes first and pick that direction.</string>
+    <string name="orient_x">Machine X axis goes:</string>
+    <string name="orient_y">Machine Y axis goes:</string>
+    <string name="orient_y_hint">Y is set automatically when you pick X. Check it with its test and change it if it doesn\'t match.</string>
+    <string name="btn_test_axis">Test</string>
+    <string name="dir_right">→ right</string>
+    <string name="dir_left">← left</string>
+    <string name="dir_up">↑ away from you</string>
+    <string name="dir_down">↓ toward you</string>
+    <string name="btn_orient_reset">Reset to default</string>
+    <string name="credits_made_by">Made by</string>
+    <string name="err_sd_busy">The laser has a job open from its SD card (running or paused), so it refuses other commands. Resume or cancel that job, then move the head.</string>
+
+    <!-- copies, saved workpieces -->
+    <string name="ws_drag_hint">Drag a picture with your finger to move it. Tap a copy to select it.</string>
+    <string name="ws_stale_home">The machine position may no longer match the map. Press Home: this workpiece was recorded after homing, so it will be accurate again.</string>
+    <string name="copies_count">Copies of the picture: %1$d</string>
+    <string name="btn_add_copy">+ Copy</string>
+    <string name="btn_remove_copy">Delete selected</string>
+    <string name="btn_arrange">Arrange</string>
+    <string name="desc_copies">+ Copy adds another identical picture (e.g. for several keychains at once); drag each one to its place. Arrange spreads them evenly over the workpiece. Center puts the selected one in the middle, Fit resizes a single picture to fit the workpiece. All copies are engraved in the same job.</string>
+    <string name="ws_map_title">Mapping the wood</string>
+    <string name="ws_homed_yes">The machine has been homed: positions will be the same next time too.</string>
+    <string name="ws_homed_no">The machine hasn\'t been homed since connecting.</string>
+    <string name="tpl_home_tip">Tip: press Home before mapping. A workpiece saved that way stays accurate even after the laser is switched off and on (just press Home again).</string>
+    <string name="tpl_title">Saved workpieces</string>
+    <string name="tpl_loaded">Loaded: %1$s</string>
+    <string name="tpl_none_loaded">No saved workpiece loaded.</string>
+    <string name="btn_tpl_save">Save workpiece…</string>
+    <string name="desc_templates">Saves the wood map, the position of every copy, the picture size and the laser settings (type, power, speed, passes). The photo isn\'t saved, so you can engrave a different one each time.</string>
+    <string name="tpl_empty">No saved workpieces yet. Map the wood and place the picture, then tap Save workpiece….</string>
+    <string name="tpl_info">%1$d points · %2$d copies · picture %3$d mm · %4$s</string>
+    <string name="btn_load">Load</string>
+    <string name="btn_delete">Delete</string>
+    <string name="tpl_save_title">Save workpiece</string>
+    <string name="tpl_name_label">Name (e.g. Keychain pendants)</string>
+    <string name="tpl_overwrite">A workpiece with this name already exists and will be replaced with the new version.</string>
+    <string name="btn_save">Save</string>
+    <string name="tpl_delete_title">Delete workpiece “%1$s”?</string>
+    <string name="tpl_saved">Workpiece “%1$s” saved.</string>
+</resources>
